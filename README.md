@@ -56,4 +56,4 @@ O exemplo cresce a cada aula no [repositório do modelo](https://github.com/Prof
 
 ---
 
-**Profe. Berssa** | Dr. João Henrique Berssanette
+**Cauã Borcezi Ferreira**
